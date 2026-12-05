@@ -12,7 +12,7 @@ import com.mojang.logging.LogUtils;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.texture.DynamicTexture;
+import my.celium.org.darkmode.compat.Textures;
 import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 
@@ -112,8 +112,7 @@ public final class CustomLoading {
             NativeImage image = NativeImage.read(in);
             texW = image.getWidth();
             texH = image.getHeight();
-            Minecraft.getInstance().getTextureManager().register(ID,
-                    new DynamicTexture(() -> "Dark Mode custom loading screen", image));
+            Textures.register(ID, "Dark Mode custom loading screen", image);
             ready = texW > 0 && texH > 0;
         } catch (IOException | RuntimeException e) {
             LOGGER.warn("Dark Mode could not load {}", path, e);

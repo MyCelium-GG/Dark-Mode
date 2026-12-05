@@ -14,11 +14,12 @@ import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.components.Tooltip;
 import net.minecraft.client.gui.screens.Screen;
+import my.celium.org.darkmode.compat.CompatScreen;
 import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
 
 /** The settings. Texture changes apply when this closes, because they need a resource reload. */
-public final class DarkModeScreen extends Screen {
+public final class DarkModeScreen extends CompatScreen {
     private static final int COLUMN = 150;
     private static final int GAP = 4;
     private static final int ROW = 24;
@@ -99,8 +100,8 @@ public final class DarkModeScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
-        super.extractRenderState(graphics, mouseX, mouseY, partialTick);
+    protected void extract(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+        extractWidgets(graphics, mouseX, mouseY, partialTick);
         graphics.centeredText(this.font, this.title, this.width / 2, 12, TEXT);
         graphics.centeredText(this.font, Component.translatable("darkmode.settings.image.drop"), this.width / 2,
                 30 + ROW * 5 + 14 + 26, HINT);

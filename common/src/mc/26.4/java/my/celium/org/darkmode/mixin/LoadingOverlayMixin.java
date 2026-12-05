@@ -20,6 +20,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
+// This copy: 26.4 (drawing hooks lost the mouse arguments, texture loading takes a ResourceProvider).
 @Mixin(LoadingOverlay.class)
 abstract class LoadingOverlayMixin {
     @Shadow
@@ -59,7 +60,7 @@ abstract class LoadingOverlayMixin {
      * exactly like the logo does.
      */
     @Inject(method = "extractRenderState", at = @At(value = "INVOKE", target = "Lnet/minecraft/util/ARGB;white(F)I"))
-    private void darkmode$scene(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float a, CallbackInfo info) {
+    private void darkmode$scene(GuiGraphicsExtractor graphics, CallbackInfo info) {
         if (!DarkGate.active()) {
             return;
         }
@@ -68,9 +69,9 @@ abstract class LoadingOverlayMixin {
         float fadeInAnim = fadeInStart > -1L ? (now - fadeInStart) / 500.0F : -1.0F;
         float alpha;
         if (fadeOut >= 1.0F) {
-            alpha = 1.0F - Mth.clamp(fadeOut - 1.0F, 0.0F, 1.0F);
+            alpha = 1.0F - Math.clamp(fadeOut - 1.0F, 0.0F, 1.0F);
         } else if (fadeIn) {
-            alpha = Mth.clamp(fadeInAnim, 0.0F, 1.0F);
+            alpha = Math.clamp(fadeInAnim, 0.0F, 1.0F);
         } else {
             alpha = 1.0F;
         }

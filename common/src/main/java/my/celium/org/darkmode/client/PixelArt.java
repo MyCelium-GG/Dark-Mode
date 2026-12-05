@@ -8,8 +8,8 @@ import com.mojang.blaze3d.platform.NativeImage;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
-import net.minecraft.client.renderer.texture.DynamicTexture;
+import my.celium.org.darkmode.compat.Pipelines;
+import my.celium.org.darkmode.compat.Textures;
 import net.minecraft.resources.Identifier;
 import net.minecraft.util.ARGB;
 
@@ -63,21 +63,21 @@ final class PixelArt {
         if (baked == null || baked.w != w || baked.h != h) {
             baked = bake(key, w, h, painter);
         }
-        gfx.blit(RenderPipelines.GUI_TEXTURED, baked.id, 0, 0, 0f, 0f, w * scale, h * scale, w, h, w, h,
+        gfx.blit(Pipelines.TEXTURED, baked.id, 0, 0, 0f, 0f, w * scale, h * scale, w, h, w, h,
                 ARGB.white(alpha));
     }
 
     /** Draws an already registered texture: {@code region} of it stretched over the box, faded. */
     static void image(GuiGraphicsExtractor gfx, Identifier id, int x, int y, int w, int h,
             float u, float v, int regionW, int regionH, int texW, int texH, float alpha) {
-        gfx.blit(RenderPipelines.GUI_TEXTURED, id, x, y, u, v, w, h, regionW, regionH, texW, texH, ARGB.white(alpha));
+        gfx.blit(Pipelines.TEXTURED, id, x, y, u, v, w, h, regionW, regionH, texW, texH, ARGB.white(alpha));
     }
 
     private static Baked bake(String key, int w, int h, Consumer<Paint> painter) {
         NativeImage image = new NativeImage(w, h, true);
         painter.accept(new Image(image));
         Identifier id = Identifier.fromNamespaceAndPath("darkmode", "art/" + next++);
-        Minecraft.getInstance().getTextureManager().register(id, new DynamicTexture(() -> "Dark Mode art", image));
+        Textures.register(id, "Dark Mode art", image);
         Baked baked = new Baked(id, w, h);
         Baked old = CACHE.put(key, baked);
         if (old != null) {
