@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.0] - 2026-12-08
+
+### Added
+- Minecraft 26.4 support on Fabric. Forge and NeoForge follow as soon as they support 26.4.
+
+### Changed
+- Requires Mycel 1.8.0 or newer.
+
 ## [1.3.0] - 2026-11-27
 
 The new Christmas loading screens.
