@@ -1,7 +1,7 @@
 {
-  "darkmode.settings.title": "Dark Mode",
+  "darkmode.settings.title": "ダークモード",
   "darkmode.settings.hint": "色の変更はこの画面を閉じると反映されます。",
-  "darkmode.settings.enabled": "Dark Mode",
+  "darkmode.settings.enabled": "ダークモード",
   "darkmode.settings.enabled.tip": "暗い画面のオン・オフ。",
   "darkmode.settings.theme": "テーマ",
   "darkmode.settings.theme.tip": "暗い画面の色合い。冬ではメニューの後ろに雪も降ります。",
