@@ -39,7 +39,7 @@ Open **Options** and click **Dark Mode**, right under Credits & Attribution.
 
 - Client-side: servers don't need it
 - Requires [Mycel](https://www.curseforge.com/minecraft/mc-mods/mycel). Without it the game still starts, and Dark Mode tells you in chat that Mycel is missing
-- Fabric, Forge and NeoForge, Minecraft 26.1 to 26.3
+- Minecraft 26.1 to 26.4 on Fabric and NeoForge, and 26.1 to 26.3 on Forge (26.4 follows once Forge supports it)
 - On Forge and NeoForge, the very first loading window comes from the loader before any mod runs, so it stays plain. The Christmas scenes and your own image show on every loading screen after that.
 - If a screen from another mod looks wrong, add that mod under **Mods to leave alone**
 - Optional anonymous stats and error reports (FastStats, Minecraft 26.2 and 26.3): nothing is sent unless you agree on the screen at first start. [What is sent](https://wiki.mycelium-gg.org/privacy#mod-stats)
