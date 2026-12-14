@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MyCelium-GG/Dark-Mode/09bc36648a30/docs/img/banners/header.svg" alt="Dark Mode" width="100%">
-</p>
+![Dark Mode](docs/img/page/title.png)
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/dark-mode"><img src="https://img.shields.io/curseforge/dt/1778707?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
@@ -13,26 +11,73 @@
   <a href="https://github.com/MyCelium-GG/Dark-Mode/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MyCelium-GG/Dark-Mode?style=flat-square&color=F2C14E" alt="License"></a>
 </p>
 
-<a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="https://raw.githubusercontent.com/MyCelium-GG/Dark-Mode/67132fcb6205/docs/img/banners/mycel-required.svg" alt="Mycel is required: this mod needs the Mycel library to run. Install Mycel next to it, for the same Minecraft version and loader. Download it from CurseForge." width="100%"></a>
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/darkmode/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
 
-![About the mod](https://raw.githubusercontent.com/MyCelium-GG/Dark-Mode/09bc36648a30/docs/img/banners/about-the-mod.svg)
+![A chest screen in dark mode](docs/img/page/chest.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Dark-Mode/main/docs/img/banners/about.svg" alt="Dark Mode Turns every screen in Minecraft dark, including the Mojang loading screen and screens from other mods. Requires Mycel. Minecraft 26.1 to 26.4 on Fabric and NeoForge, and 26.1 to 26.3 on Forge (26.4 follows once Forge supports it)." width="100%">
+![What it does](docs/img/page/h-what-it-does.png)
 
-![Christmas update](https://raw.githubusercontent.com/MyCelium-GG/Dark-Mode/09bc36648a30/docs/img/banners/christmas-update.svg)
+You're playing at night, you open a chest and a bright grey screen hits you in the face. Dark Mode turns every screen dark: menus, inventories, furnaces, anvils, books, the creative menu and even the red Mojang loading screen.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Dark-Mode/09bc36648a30/docs/img/banners/christmas-update-box.svg" alt="Two new Christmas loading screens: Christmas Village and Christmas Gifts, real winter scenes built in Minecraft and shot with shaders, with light snow falling over them. The first Christmas screen stays as Christmas (legacy). Your own loading screen: Drag a PNG onto the Dark Mode settings screen, or put it in config/darkmode/loading.png, and pick Your image. It fills the window like a wallpaper. W" width="100%">
+Resource packs usually cover only Minecraft itself. This mod also darkens the screens of your other mods, without any extra setup. Items, hearts and logos keep their colors, and dark text gets brighter so you can still read it.
 
-![The Christmas Village loading screen](https://wiki.mycelium-gg.org/darkmode/img/christmas-village.png)
+![Make it yours](docs/img/page/h-make-it-yours.png)
 
-![The Christmas Gifts loading screen](https://wiki.mycelium-gg.org/darkmode/img/christmas-gifts.png)
+Open **Options** and click **Dark Mode**. Choose between the themes Neutral, Midnight, Forest, Plum, Ember and Winter, and set how dark it should be, from soft grey to almost black. You can darken the hotbar too.
 
-![Settings](https://raw.githubusercontent.com/MyCelium-GG/Dark-Mode/09bc36648a30/docs/img/banners/settings.svg)
+If a screen from another mod looks wrong, add that mod to **Mods to leave alone** and it stays as it was.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Dark-Mode/09bc36648a30/docs/img/banners/settings-table.svg" alt="Settings table: Dark Mode, On, Turns the mod on or off; Theme, Neutral, Neutral, Midnight, Forest, Plum, Ember or Winter; Brightness, 30%, How bright dark screens are; Loading screen, Black, Black, Charcoal, Midnight, Plum, Red (normal), Christmas Village, Christmas Gifts, Christmas (legacy) or Your image; Mod screens, On, Also darken screens from other mods; HUD, Off, Also darken the hotbar and other parts of th" width="100%">
+![An inventory in the Midnight theme](docs/img/page/midnight.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Dark-Mode/09bc36648a30/docs/img/banners/settings-box.svg" alt="Color changes apply when you close the settings, with a short resource reload." width="100%">
+![Your own loading screen](docs/img/page/h-your-own-loading-screen.png)
 
-![Good to know](https://raw.githubusercontent.com/MyCelium-GG/Dark-Mode/09bc36648a30/docs/img/banners/good-to-know.svg)
+The loading screen can be black, dark grey, midnight blue or plum, or show one of the Christmas scenes with falling snow. You can also drag any PNG picture onto the settings screen, and it becomes your loading screen.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Dark-Mode/09bc36648a30/docs/img/banners/good-to-know-box.svg" alt="Without Mycel: The game still starts. Dark Mode stays off and tells you in chat that Mycel is missing, with a download link. Forge and NeoForge: Their first loading window opens before any mod runs, so it stays plain. The Christmas scenes and your own image show on every loading screen after that. Other mods: If a screen from another mod looks wrong, add that mod under Mods to leave alone. Languag" width="100%">
+![The Christmas Village loading screen, a snowy village with lit windows](docs/img/page/christmas-village.png)
+
+![How to install](docs/img/page/h-how-to-install.png)
+
+Put Dark Mode and Mycel, the small library all our mods use, into your mods folder. On Fabric you also need Fabric API. It runs only in your own game, so it works on every server.
+
+- **Minecraft**: 26.1 to 26.4
+- **Loaders**: Fabric, Forge and NeoForge
+- **Java**: 25
+- **Languages**: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese, Simplified Chinese
+
+![Settings](docs/img/page/h-settings.png)
+
+The settings are in `config/darkmode.json`. You can also change them in game: from the mod list, on Fabric with Mod Menu, or with `/mycel set darkmode`.
+
+| Key | Default | What it does |
+| --- | --- | --- |
+| `enabled` | `true` | Turns dark screens on or off. |
+| `theme` | `NEUTRAL` | The tint: `NEUTRAL`, `MIDNIGHT`, `FOREST`, `PLUM`, `EMBER` or `WINTER` (with snow behind menus). |
+| `brightness` | `30` | How bright dark screens are, from 8 to 60 percent of normal. |
+| `loadingScreen` | `BLACK` | What the Mojang screen shows: `BLACK`, `CHARCOAL`, `MIDNIGHT`, `PLUM`, `RED` (normal), `CHRISTMAS_VILLAGE`, `CHRISTMAS_GIFTS`, `CHRISTMAS` (the legacy pixel-art scene) or `CUSTOM` (your image from `config/darkmode/loading.png`). |
+| `modScreens` | `true` | Also darken screens from other mods. |
+| `hud` | `false` | Also darken the hotbar and other parts of the HUD. |
+| `drawnBackgrounds` | `true` | Darken light backgrounds that screens draw in code. |
+| `readableText` | `true` | Brighten dark text so it stays readable. |
+| `skippedMods` | `[]` | Mod ids whose screens stay as they are, such as `create`. |
+
+![Anonymous stats](docs/img/page/h-anonymous-stats.png)
+
+Dark Mode can send anonymous stats and errors in its own code. In your own game a screen asks you first, and nothing is sent before you agree. [What is sent](https://wiki.mycelium-gg.org/privacy#mod-stats)
+
+Every detail is on the wiki.
+
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/darkmode/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
+
+![More from MyCelium](docs/img/page/h-more-from-mycelium.png)
+
+<p align="center">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/better-server-list"><img src="docs/img/page/b-better-server-list.png" alt="Better Server List" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/bread-fps"><img src="docs/img/page/b-bread.png" alt="Bread" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/f3-keybinds"><img src="docs/img/page/b-f3-keybinds.png" alt="F3 Keybinds" height="45"></a>
+</p>
