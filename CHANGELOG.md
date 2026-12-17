@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.5.1] - 2026-12-17
+
+### Changed
+- Fabric: also for Minecraft 26.4.1 (the 26.4 jar runs on it unchanged).
+- Requires Mycel 1.9.1 or newer.
+
 ## [1.5.0] - 2026-12-17
 
 ### Added
