@@ -5,6 +5,16 @@ plugins {
 
 description = rootProject.description
 
+repositories {
+    maven {
+        name = 'TerraformersMC'
+        url = 'https://maven.terraformersmc.com/releases'
+        content {
+            includeGroup('com.terraformersmc')
+        }
+    }
+}
+
 dependencies {
     // MC 26.1+ ships non-obfuscated: Loom 1.18+ needs no mappings layer.
     minecraft "com.mojang:minecraft:${minecraft_version}"
@@ -14,6 +24,8 @@ dependencies {
     // discovered via ServiceLoader; the mod calls Mycel.initialize() itself).
     // Declared as a real mod dependency in fabric.mod.json for production.
     localRuntime "${mycel_coordinates}"
+    // Mod Menu API for the settings button (compile only: Mod Menu stays optional).
+    compileOnly("com.terraformersmc:modmenu:${modmenu_version}") { transitive = false }
 }
 
 loom {

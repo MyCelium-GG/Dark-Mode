@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.5.0] - 2026-12-17
+
+### Added
+- Fabric: the settings button in Mod Menu opens the Dark Mode screen with its themes and previews, the same screen as the Options button and the Mods list on Forge and NeoForge. Before, Mod Menu showed a plain list of the settings.
+
+### Changed
+- Requires Mycel 1.9.0 or newer.
+
 ## [1.4.2] - 2026-12-11
 
 ### Added
