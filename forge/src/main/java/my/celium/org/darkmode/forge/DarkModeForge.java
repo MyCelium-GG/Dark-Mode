@@ -13,12 +13,12 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
  */
 @Mod("darkmode")
 public final class DarkModeForge {
-    public DarkModeForge(@SuppressWarnings("unused") FMLJavaModLoadingContext context) {
+    public DarkModeForge(FMLJavaModLoadingContext context) {
         if (!ModList.isLoaded("mycel")) {
             DarkGate.markMycelMissing();
             MissingMycel.logOnce();
             return;
         }
-        DarkModeForgeStart.start();
+        DarkModeForgeStart.start(context);
     }
 }

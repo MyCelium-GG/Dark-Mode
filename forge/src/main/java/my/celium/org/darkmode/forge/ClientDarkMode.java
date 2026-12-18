@@ -10,8 +10,8 @@ final class ClientDarkMode {
     private ClientDarkMode() {
     }
 
-    static void register() {
-        ModLoadingContext.get().registerExtensionPoint(ConfigScreenHandler.ConfigScreenFactory.class,
+    static void register(ModLoadingContext context) {
+        context.registerExtensionPoint(ConfigScreenHandler.ConfigScreenFactory.class,
                 () -> new ConfigScreenHandler.ConfigScreenFactory(
                         (Minecraft minecraft, Screen parent) -> new DarkModeScreen(parent)));
     }
